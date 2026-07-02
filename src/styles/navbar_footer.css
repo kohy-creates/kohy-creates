@@ -33,6 +33,11 @@ header {
 	width: 60px;
 	display: block;
 	border-radius: 50%;
+	transition: 0.35s ease;
+}
+
+.logo img:hover {
+	scale: 115%;
 }
 
 .nav-links {
@@ -60,7 +65,7 @@ header {
 
 	color: white;
 	text-decoration: none;
-	
+
 }
 
 .nav-links a:hover {

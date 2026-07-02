@@ -55,6 +55,7 @@ a {
 	.col1 {
 		flex: 1;
 		text-align: left;
+		padding: 0rem 2rem;
 	}
 
 	.col2 {
@@ -63,6 +64,7 @@ a {
 		flex-direction: column;
 		align-items: center;
 		border-left: var(--hr);
+		padding: 0rem 2rem;
 	}
 }
 
