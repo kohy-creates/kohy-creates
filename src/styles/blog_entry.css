@@ -86,3 +86,10 @@ div.blogTitle {
 	margin-top: 0px;
 	padding: 1.5rem 0.5rem;
 }
+
+blockquote {
+	color: var(--muted);
+	border-left: 4px solid gray;
+	padding-left: 1rem;
+	margin-left: 0;
+}

@@ -3,6 +3,9 @@ title: "ADJ 1.4.2 Changelog"
 description: "'Rounding Out The Adventure ~ Part 2'"
 pubDate: 2026-07-03
 img: "1.4.2"
+tags:
+    - adj
+    - changelog
 ---
 
 > *Using a format like this for the blog thumbnail might cost me 'cause in the past I have been accused by The Creeper's Code community of plagiarising lmao.*

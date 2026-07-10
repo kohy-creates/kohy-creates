@@ -171,3 +171,14 @@ h6::after {
 .mcfont {
 	font-family: 'MinecraftSeven';
 }
+
+
+.card p a,
+.card li a {
+	color: lightskyblue
+}
+
+.card p a:hover,
+.card li a:hover {
+	text-decoration: underline;
+}
