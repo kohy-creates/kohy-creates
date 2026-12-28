@@ -1,0 +1,143 @@
+body {
+	background: var(--background-color) url('../images/bg.png');
+}
+
+nav {
+	background: #211710 url('../images/bg_navbar.png');
+	position: sticky;
+	top: 0;
+	overflow: visible;
+	z-index: 10;
+	display: block;
+}
+
+nav::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 100%);
+	pointer-events: none;
+	z-index: 0;
+}
+
+nav .nav-container {
+	position: relative;
+	z-index: 1;
+	width: 1000px;
+	margin: 0 auto;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	padding: 0;
+}
+
+nav ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+}
+
+nav ul li {
+	float: left;
+}
+
+nav ul li a {
+	display: block;
+	color: white;
+	text-align: center;
+	padding: 11px 16px;
+	text-decoration: none;
+}
+
+nav ul li a:hover {
+	background-color: #11111169;
+	box-shadow: inset 0 -3px 0 0 var(--btn-normal-inner-border-lt-hover-color);
+}
+
+nav ul li.active a {
+	background-color: #11111169;
+	box-shadow: inset 0 -3px 0 0 var(--btn-normal-inner-border-lt-hover-color);
+}
+
+footer {
+	position: relative;
+	margin-top: 0;
+	min-height: 48px;
+	height: auto;
+	background: #211710 url('../images/bg_footer.png');
+	padding: 0;
+	clear: both;
+	text-align: center;
+	color: #999;
+}
+
+footer::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.8) 100%);
+	pointer-events: none;
+	z-index: 0;
+}
+
+footer p:first-child {
+	padding-top: 15px;
+}
+
+footer p:last-child {
+	padding-bottom: 15px;
+}
+
+footer p {
+	position: relative;
+	z-index: 1;
+	padding: 0 20px;
+	padding-top: 0px;
+	margin: 0;
+	line-height: 18px;
+	color: #888;
+}
+
+img.avatar {
+	border-radius: 50%;
+	width: 15em;
+	height: 15em;
+	object-fit: cover;
+	box-shadow: 0 0 20px white;
+}
+
+ul#socials {
+	list-style-type: none;
+	margin: 0;
+	padding: 0 12px;
+	box-sizing: border-box;
+	flex: 1;
+
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+ul#socials li {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	flex: 1;
+}
+
+ul#socials button {
+	width: 100%;
+	margin: 0;
+	box-sizing: border-box;
+	flex: 1;
+	font-size: 1.5em
+}
+
+
+ul#socials button img {
+	width: 1em;
+	height: 1em;
+	margin-right: 0.5em;
+	display: flex;
+}
