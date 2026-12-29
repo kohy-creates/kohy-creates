@@ -53,4 +53,20 @@
 		}
 		ageElement.textContent = age;
 	}
+
+	document.querySelectorAll(".logo[img]").forEach(e => {
+		const img = document.createElement("img");
+		const imgSrc = e.getAttribute("img");
+		const color = e.getAttribute("color");
+		img.src = "https://cdn.simpleicons.org/" + imgSrc + (color ? `/${color}` : "") + "?viewbox=auto";
+		img.alt = imgSrc + " logo";
+
+		img.style.width = "1em";
+		img.style.height = "auto";
+		img.style.verticalAlign = "middle";
+		img.style.marginRight = "0.3em";
+		img.style.display = "inline";
+
+		e.appendChild(img);
+	});
 })());

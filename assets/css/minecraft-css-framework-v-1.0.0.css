@@ -98,7 +98,8 @@ html {
 
 ol,
 ul {
-	list-style: none;
+	list-style: square;
+	margin-left: 1.5em
 }
 
 a {
@@ -1405,67 +1406,67 @@ p a:hover {
   */
 
 .black {
-	color: var(--color-code-black);
+	color: var(--color-code-black) !important;
 }
 
 .dark-blue {
-	color: var(--color-code-dark-blue);
+	color: var(--color-code-dark-blue) !important;
 }
 
 .dark-green {
-	color: var(--color-code-dark-green);
+	color: var(--color-code-dark-green) !important;
 }
 
 .dark-aqua {
-	color: var(--color-code-dark-aqua);
+	color: var(--color-code-dark-aqua) !important;
 }
 
 .dark-red {
-	color: var(--color-code-dark-red);
+	color: var(--color-code-dark-red) !important;
 }
 
 .dark-purple {
-	color: var(--color-code-dark-purple);
+	color: var(--color-code-dark-purple) !important;
 }
 
 .gold {
-	color: var(--color-code-gold);
+	color: var(--color-code-gold) !important;
 }
 
 .gray {
-	color: var(--color-code-gray);
+	color: var(--color-code-gray) !important;
 }
 
 .dark-gray {
-	color: var(--color-code-dark-gray);
+	color: var(--color-code-dark-gray) !important;
 }
 
 .blue {
-	color: var(--color-code-blue);
+	color: var(--color-code-blue) !important;
 }
 
 .green {
-	color: var(--color-code-green);
+	color: var(--color-code-green) !important;
 }
 
 .aqua {
-	color: var(--color-code-aqua);
+	color: var(--color-code-aqua) !important;
 }
 
 .red {
-	color: var(--color-code-red);
+	color: var(--color-code-red) !important;
 }
 
 .light-purple {
-	color: var(--color-code-light-purple);
+	color: var(--color-code-light-purple) !important;
 }
 
 .yellow {
-	color: var(--color-code-yellow);
+	color: var(--color-code-yellow) !important;
 }
 
 .white {
-	color: var(--color-code-white);
+	color: var(--color-code-white) !important;
 }
 
 .shadow {
@@ -1533,12 +1534,6 @@ div.mctooltip {
 	/* font-size: xx-large; */
 	font-size: large;
 	/* padding: 0.315em; */
-	padding: 0.31em;
-	border: 7px solid transparent;
-	border-radius: 13px;
-	border-image: url(../images/tooltip.png) 30% repeat;
-	color: #FCFCFC;
-	background-color: #1E0F1E;
 	/* background-color: rgb(59, 197, 41); */
 	position: fixed;
 	z-index: 999;
@@ -1549,6 +1544,15 @@ div.mctooltip {
 	word-spacing: 0.2em;
 	line-height: 1.4em;
 	user-select: none;
+}
+
+.tooltip-bg {
+	padding: 0.5em;
+	border: 7px solid transparent;
+	border-radius: 13px;
+	border-image: url(../images/tooltip.png) 30% repeat;
+	color: #FCFCFC;
+	background-color: #1E0F1E;
 }
 
 .tooltip {

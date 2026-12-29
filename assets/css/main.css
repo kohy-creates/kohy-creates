@@ -1,14 +1,21 @@
 body {
 	background: var(--background-color) url('../images/bg.png');
+	min-height: 100vh;
+	min-width: 100dvw;
+	display: flex;
+	flex-direction: column;
 }
 
 nav {
 	background: #211710 url('../images/bg_navbar.png');
+	overflow: visible;
+	display: block;
+}
+
+#navbar {
 	position: sticky;
 	top: 0;
-	overflow: visible;
 	z-index: 10;
-	display: block;
 }
 
 nav::after {
@@ -62,14 +69,18 @@ nav ul li.active a {
 
 footer {
 	position: relative;
-	margin-top: 0;
 	min-height: 48px;
+
 	height: auto;
 	background: #211710 url('../images/bg_footer.png');
 	padding: 0;
 	clear: both;
 	text-align: center;
 	color: #999;
+}
+
+#footer {
+	margin-top: auto;
 }
 
 footer::before {
@@ -132,12 +143,4 @@ ul#socials button {
 	box-sizing: border-box;
 	flex: 1;
 	font-size: 1.5em
-}
-
-
-ul#socials button img {
-	width: 1em;
-	height: 1em;
-	margin-right: 0.5em;
-	display: flex;
 }

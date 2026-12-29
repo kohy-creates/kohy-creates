@@ -11,7 +11,7 @@
     function createTooltip(text) {
         const tip = document.createElement('div');
         tip.innerHTML = text;
-        tip.className = "mctooltip";
+        tip.className = "mctooltip tooltip-bg";
         document.body.appendChild(tip);
         return tip;
     }
