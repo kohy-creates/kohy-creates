@@ -54,7 +54,26 @@
 		ageElement.textContent = age;
 	}
 
-	document.querySelectorAll(".logo[img]").forEach(e => {
+	constLearnMoreDivs = document.querySelectorAll(".learn-more");
+	constLearnMoreDivs.forEach(div => {
+		fetch("assets/template/learn_more_button.html")
+			.then(response => response.text())
+			.then(html => {
+				div.innerHTML = html;
+				const button = document.querySelector('.learn-more-button');
+				button.classList.remove('learn-more-button');
+				button.id = 'learn-more';
+				const id = div.id;
+				button.addEventListener('click', () => {
+					showModal(id);
+				});
+				div.id = ''
+			});
+	});
+})());
+
+function replaceLogos(root = document) {
+	root.querySelectorAll(".logo[img]").forEach(e => {
 		const img = document.createElement("img");
 		const imgSrc = e.getAttribute("img");
 		const color = e.getAttribute("color");
@@ -69,4 +88,6 @@
 
 		e.appendChild(img);
 	});
-})());
+}
+
+replaceLogos();

@@ -67,6 +67,15 @@
 	--color-code-light-purple: #FF55FF;
 	--color-code-yellow: #FFFF55;
 	--color-code-white: #FFFFFF;
+
+	--modal-color-base-header-gray: #494949;
+	--modal-color-base-overlay-gray: #2929298a;
+	--modal-color-base-green: #218306;
+	--modal-color-base-gray: #c6c6c6;
+	--modal-color-base-dark-gray: #4c4c4c;
+	--modal-color-base-dark-gray-two: #585659;
+	--modal-color-base-dark-gray-three: #313233;
+	--modal-color-base-dark-gray-four: #131311;
 }
 
 @font-face {
@@ -1557,4 +1566,130 @@ div.mctooltip {
 
 .tooltip {
 	text-decoration: underline dotted;
+}
+
+/**
+ * Popup
+ * Adapted from https://github.com/avy9999/minecraft-portfolio/blob/main/src/components/Modal
+ */
+#overlay {
+	height: 100%;
+	width: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 100;
+	background-color: var(--modal-color-base-overlay-gray);
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.4s ease-in-out, visibility 0.4s;
+}
+
+#overlay.visible {
+	opacity: 1;
+	visibility: visible;
+}
+
+.modal {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, 100%);
+	width: 100%;
+	max-width: 700px;
+	height: 665px;
+	z-index: 120;
+	border: 4px solid var(--modal-color-base-dark-gray-four);
+	border-radius: 4px;
+	transition: all 0.4s ease-in-out;
+	opacity: 0;
+	display: flex;
+	flex-direction: column;
+}
+
+.modal.modal-enter {
+	transform: translate(-50%, -50%);
+	opacity: 1;
+}
+
+.modal.modal-exit {
+	transform: translate(-50%, 100%);
+	opacity: 0;
+}
+
+.modal-header {
+	display: flex;
+	justify-content: flex-start;
+	flex-direction: row;
+	align-items: center;
+	background-color: var(--modal-color-base-gray);
+	padding: 16px 30px;
+	width: 100%;
+}
+
+.modal-header-wrapper {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	flex-direction: row;
+	align-items: center;
+}
+
+.modal-title {
+	font-size: 24px;
+}
+
+@media screen and (max-width: 450px) {
+
+	.modal-header {
+		padding-left: 15px;
+		padding-right: 15px;
+	}
+
+	.modal-title {
+		font-size: 22px;
+		width: 80%;
+	}
+}
+
+.modal-close-button {
+	background-color: transparent;
+	outline: none;
+	border: none;
+	display: flex;
+	place-content: center;
+	justify-content: center;
+	align-items: center;
+	padding: 5px;
+	color: var(--modal-color-base-dark-gray);
+}
+
+.modal-close-button:hover {
+	cursor: pointer;
+	background-color: var(--modal-color-base-dark-gray-two);
+	color: white;
+}
+
+.modal-body {
+	flex: 1;
+	width: 100%;
+	overflow-x: hidden;
+	overflow-y: scroll;
+	background-color: var(--modal-color-base-dark-gray-three);
+	border: 6px solid var(--modal-color-base-dark-gray-two);
+	border-radius: 4px;
+}
+
+.modal-body::-webkit-scrollbar {
+	width: 12px;
+}
+
+.modal-body::-webkit-scrollbar-track {
+	background-color: var(--modal-color-base-gray);
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+	border: 2px solid var(--modal-color-base-dark-gray-four);
+	background-color: var(--modal-color-base-gray);
+	box-shadow: inset 0px 2px #ffffffc0, inset 0px -2px #323232c0;
 }
